@@ -1,0 +1,1 @@
+I created this Excel dashboard using football match data. I cleaned the data, created Pivot Tables to summarize match outcomes and team statistics, and built Pivot Charts to visualize the distribution of wins and the number of matches played by each home team. I also calculated key metrics like total matches, total goals, and average goals per match
